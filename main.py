@@ -1,3 +1,5 @@
+import functions
+
 print("Hello World")
 
 print("bye world!")
