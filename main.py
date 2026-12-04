@@ -2,7 +2,7 @@ from device import Device
 
 dut = Device()
 
-while(True):
+while True:
     cmd=input("serdes>")
 
     if cmd == "exit":
